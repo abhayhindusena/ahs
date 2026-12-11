@@ -1,11 +1,11 @@
 // Abhay Hindu Sena — Dedicated Subpage Redirect Gatekeeper
-// Only 'join' is publicly accessible. All other subpages redirect immediately to /join.
+// Only 'join' and 'privacy' are publicly accessible. All other subpages redirect immediately to /join.
 (function() {
   'use strict';
 
-  // Check if current page is already join
+  // Check if current page is join or privacy
   const currentPath = window.location.pathname.toLowerCase();
-  if (currentPath.includes('join')) {
+  if (currentPath.includes('join') || currentPath.includes('privacy')) {
     return;
   }
 
